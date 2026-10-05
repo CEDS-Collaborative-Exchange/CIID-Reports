@@ -19,6 +19,10 @@ The primary funnel chart visualization represents **four major transition stages
 * [x] The latest version of Power BI Desktop
 * [x] VPN access if required
 
+### Download the Report
+
+{% embed url="https://github.com/CEDS-Collaborative-Exchange/CIID-Reports/tree/main/03)%20part-C-to-B-transition" %}
+
 ## Explore the Report
 
 {% hint style="warning" %}
